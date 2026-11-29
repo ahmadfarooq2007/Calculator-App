@@ -1,0 +1,139 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #10131f;
+    font-family: Arial, sans-serif;
+    padding: 20px;
+}
+
+.calculator {
+    width: 100%;
+    max-width: 360px;
+    background: #1c2233;
+    padding: 25px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.4);
+}
+
+.calculator-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: white;
+    margin-bottom: 25px;
+}
+
+.calculator-header h2 {
+    font-size: 21px;
+}
+
+.calculator-header span {
+    color: #8d98b5;
+    font-size: 12px;
+}
+
+.display {
+    background: #111827;
+    padding: 20px 15px;
+    border-radius: 12px;
+    text-align: right;
+    min-height: 110px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+#previous-operand {
+    color: #8d98b5;
+    font-size: 15px;
+    min-height: 22px;
+    overflow-wrap: anywhere;
+}
+
+#current-operand {
+    color: white;
+    font-size: 36px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+button {
+    height: 58px;
+    border: none;
+    border-radius: 12px;
+    background: #2b344a;
+    color: white;
+    font-size: 19px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #3c4965;
+    transform: translateY(-2px);
+}
+
+button:active {
+    transform: scale(0.95);
+}
+
+.function {
+    background: #35435c;
+    color: #68d8ff;
+}
+
+.operator {
+    background: #253c59;
+    color: #68d8ff;
+}
+
+.equal {
+    background: #1685d1;
+    color: white;
+}
+
+.equal:hover {
+    background: #249ce9;
+}
+
+.footer {
+    text-align: center;
+    color: #78849d;
+    font-size: 11px;
+    margin-top: 22px;
+}
+
+@media (max-width: 400px) {
+    .calculator {
+        padding: 18px;
+    }
+
+    .buttons {
+        gap: 9px;
+    }
+
+    button {
+        height: 54px;
+    }
+
+    #current-operand {
+        font-size: 30px;
+    }
+}
