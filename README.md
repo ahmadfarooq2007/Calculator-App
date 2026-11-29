@@ -1,5 +1,7 @@
 # Simple Calculator App
 
+[Live Demo](https://ahmadfarooq2007.github.io/Calculator-App/)
+
 ## 1. Project Overview
 
 **Project Name:** Simple Calculator App
